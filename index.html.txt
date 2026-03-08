@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spam Link Ya Hebaaaaa 💀</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+#message{
+    display:none;
+    animation:fade 2s;
+}
+
+@keyframes fade{
+from{opacity:0}
+to{opacity:1}
+}
+
+button{
+    padding:15px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div id="start">
+<h2>⚠️ Suspicious Link Detected</h2>
+<p>Click below to scan the link</p>
+<button onclick="showMessage()">Scan</button>
+</div>
+
+<div id="message">
+<h1>🎉 Happy Birthday Ya 2lby B7bkkkk 🎉</h1>
+
+<p>
+Wait… this isn't spam.  
+</p>
+
+<p>
+I just needed a sneaky way to get your attention.
+</p>
+
+<p>
+Happy Birthday to the most BEAUTIFUL girl I know.  
+You make my life brighter just by being in it Ya me3afnaaa.
+</p>
+
+<p>
+I hope this year brings you everything you dream of and be together forever.
+</p>
+
+<h2>❤️</h2>
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("start").style.display="none";
+document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
